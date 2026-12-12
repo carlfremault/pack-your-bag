@@ -19,18 +19,18 @@
   },
   "dependencies": {
     "@repo/db": "workspace:*",
-    "@sentry/nestjs": "^10.37.0",
+    "@sentry/nestjs": "^10",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.3",
-    "uuid": "^13.0.0"
+    "uuid": "^13"
   },
   "devDependencies": {
-    "@nestjs/common": "^11.0.1",
+    "@nestjs/common": "^11",
     "@nestjs/config": "^4.0.2",
-    "@nestjs/microservices": "^11.1.24",
-    "@nestjs/passport": "^11.0.5",
-    "@nestjs/swagger": "^11.2.6",
-    "@nestjs/testing": "^11.0.1",
+    "@nestjs/microservices": "^11",
+    "@nestjs/passport": "^11",
+    "@nestjs/swagger": "^11",
+    "@nestjs/testing": "^11",
     "@nestjs/throttler": "^6.5.0",
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
@@ -42,7 +42,7 @@
     "passport-jwt": "^4.0.1",
     "reflect-metadata": "^0.2.2",
     "typescript": "^6.0.2",
-    "vitest": "^4.1.1"
+    "vitest": "^4"
   },
   "peerDependencies": {
     "@nestjs/common": "^11.0.1",

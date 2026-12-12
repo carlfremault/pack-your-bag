@@ -15,29 +15,29 @@
     "openapi": "ts-node --files -r tsconfig-paths/register scripts/generate-spec.ts"
   },
   "dependencies": {
-    "@nestjs/common": "^11.0.1",
+    "@nestjs/common": "^11",
     "@nestjs/config": "^4.0.2",
-    "@nestjs/core": "^11.0.1",
-    "@nestjs/microservices": "^11.1.24",
-    "@nestjs/platform-express": "^11.0.1",
+    "@nestjs/core": "^11",
+    "@nestjs/microservices": "^11",
+    "@nestjs/platform-express": "^11",
     "@nestjs/schedule": "^6.1.0",
-    "@nestjs/terminus": "^11.0.0",
+    "@nestjs/terminus": "^11",
     "@prisma/adapter-pg": "^7.8.0",
     "@repo/db": "workspace:*",
     "@repo/nestjs-common": "workspace:*",
-    "@sentry/nestjs": "^10.37.0",
+    "@sentry/nestjs": "^10",
     "amqp-connection-manager": "^5.0.0",
     "amqplib": "^2.0.1",
-    "joi": "^18.0.2",
+    "joi": "^18",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
-    "ua-parser-js": "^2.0.8",
-    "uuid": "^13.0.0"
+    "ua-parser-js": "^2",
+    "uuid": "^13"
   },
   "devDependencies": {
-    "@nestjs/cli": "^11.0.0",
-    "@nestjs/schematics": "^11.0.0",
-    "@nestjs/testing": "^11.0.1",
+    "@nestjs/cli": "^11",
+    "@nestjs/schematics": "^11",
+    "@nestjs/testing": "^11",
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "@repo/vitest-config": "workspace:*",
@@ -49,6 +49,6 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^6.0.2",
-    "vitest": "^4.1.1"
+    "vitest": "^4"
   }
 }
