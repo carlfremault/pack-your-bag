@@ -298,7 +298,7 @@ describe('Pack (e2e)', () => {
 
     it('should return 400 if the payload is missing required fields', async () => {
       const { body } = await ctx.packHelpers.createAssistantPack({
-        payload: {} as Partial<CreateAssistantPackDto>,
+        payload: {},
         accessToken: validAccessToken,
         expectedStatus: HttpStatus.BAD_REQUEST,
       });
@@ -1172,7 +1172,7 @@ describe('Pack (e2e)', () => {
 
       const { body } = await ctx.packHelpers.clonePack({
         id: pack.id,
-        payload: {} as Partial<ClonePackDto>,
+        payload: {},
         accessToken: validAccessToken,
         expectedStatus: HttpStatus.BAD_REQUEST,
       });

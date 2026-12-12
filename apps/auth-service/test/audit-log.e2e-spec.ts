@@ -45,9 +45,7 @@ describe('Audit Log (e2e)', () => {
     it('should create an audit log entry for a failed operation', async () => {
       const { user, refresh_token } = await createAuthenticatedUser(ctx);
       const { jti, family } = ctx.authHelpers.jwtDecode(refresh_token);
-      const { body } = (await ctx.authHelpers.refreshToken(refresh_token)) as {
-        body: AuthResponseDto;
-      };
+      const { body } = await ctx.authHelpers.refreshToken(refresh_token);
       expect(body.access_token).toBeDefined();
 
       // Try to reuse OLD token (outside grace period)

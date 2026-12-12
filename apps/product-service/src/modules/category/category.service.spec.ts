@@ -56,7 +56,7 @@ describe('CategoryService', () => {
         },
       );
 
-      await service.createCategory(dto as never, userId);
+      await service.createCategory(dto, userId);
 
       expect(capturedData).toMatchObject({
         name: 'Test Category',
@@ -80,7 +80,7 @@ describe('CategoryService', () => {
 
       mockPrismaService.category.findUnique.mockResolvedValue({ id, userId });
 
-      await service.updateCategory(id, dto as never, userId);
+      await service.updateCategory(id, dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(mockPrismaService.category.findUnique).toHaveBeenCalledWith({
