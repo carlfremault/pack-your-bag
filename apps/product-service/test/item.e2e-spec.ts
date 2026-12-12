@@ -442,7 +442,7 @@ describe('Item (e2e)', () => {
 
       await ctx.itemHelpers.updateItem({
         id: item.id,
-        payload: { categoryId: null } as unknown as Partial<UpdateItemDto>,
+        payload: { categoryId: null },
         accessToken: validAccessToken,
       });
 

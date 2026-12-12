@@ -20,7 +20,7 @@ describe('HealthController', () => {
 
   const mockConfigService = {
     get: vi.fn((key: string, defaultValue?: string): string => {
-      return (MOCK_CONFIG[key as keyof typeof MOCK_CONFIG] ?? defaultValue) as string;
+      return MOCK_CONFIG[key as keyof typeof MOCK_CONFIG] ?? defaultValue;
     }),
   };
 

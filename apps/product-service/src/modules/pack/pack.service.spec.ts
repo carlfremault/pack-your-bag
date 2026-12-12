@@ -203,7 +203,7 @@ describe('PackService', () => {
         },
       );
 
-      await service.createPack(dto as never, userId);
+      await service.createPack(dto, userId);
 
       expect(capturedData).toMatchObject({
         name: 'Test Pack',
@@ -324,7 +324,7 @@ describe('PackService', () => {
       };
       mockPrismaService.pack.findUnique.mockResolvedValue({ id, userId });
 
-      await service.updatePack(id, dto as never, userId);
+      await service.updatePack(id, dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(mockPrismaService.pack.findUnique).toHaveBeenCalledWith({

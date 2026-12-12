@@ -10,7 +10,7 @@ import { DEFAULT_LOCALE } from '@repo/constants';
  */
 export const formatLocaleDate = (
   date: Date,
-  locale: string = DEFAULT_LOCALE as string,
+  locale: string = DEFAULT_LOCALE,
   timeZone?: string,
 ): string => {
   const dateObj = new Date(date);

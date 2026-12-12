@@ -72,7 +72,7 @@ describe('ItemService', () => {
         },
       );
 
-      await service.createItem(dto as never, userId);
+      await service.createItem(dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(capturedData).toMatchObject({
@@ -97,7 +97,7 @@ describe('ItemService', () => {
         },
       );
 
-      await service.createItem(dto as never, userId);
+      await service.createItem(dto, userId);
 
       expect(capturedData.category).toEqual({ connect: { id: 'cat-1' } });
     });
@@ -117,7 +117,7 @@ describe('ItemService', () => {
         },
       );
 
-      await service.updateItem(id, dto as never, userId);
+      await service.updateItem(id, dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(mockPrismaService.item.findUnique).toHaveBeenCalledWith({
@@ -140,7 +140,7 @@ describe('ItemService', () => {
         },
       );
 
-      await service.updateItem(id, dto as never, userId);
+      await service.updateItem(id, dto, userId);
 
       expect(capturedData.category).toEqual({ connect: { id: 'cat-2' } });
     });
@@ -158,7 +158,7 @@ describe('ItemService', () => {
         },
       );
 
-      await service.updateItem(id, dto as never, userId);
+      await service.updateItem(id, dto, userId);
 
       expect(capturedData.category).toEqual({ disconnect: true });
     });
