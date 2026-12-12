@@ -785,7 +785,7 @@ describe('List (e2e)', () => {
 
       const { body } = await ctx.listHelpers.cloneList({
         id: list.id,
-        payload: {} as Partial<CloneListDto>,
+        payload: {},
         accessToken: validAccessToken,
         expectedStatus: HttpStatus.BAD_REQUEST,
       });

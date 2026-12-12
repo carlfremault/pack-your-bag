@@ -61,7 +61,7 @@ describe('TripService', () => {
         },
       );
 
-      await service.createTrip(dto as never, userId);
+      await service.createTrip(dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(capturedData).toMatchObject({
@@ -87,7 +87,7 @@ describe('TripService', () => {
         },
       );
 
-      await service.createTrip(dto as never, userId);
+      await service.createTrip(dto, userId);
 
       expect(mockPrismaService.pack.findUnique).toHaveBeenCalledWith({
         where: { id: 'pack-1', userId },
@@ -110,7 +110,7 @@ describe('TripService', () => {
         },
       );
 
-      await service.updateTrip(id, dto as never, userId);
+      await service.updateTrip(id, dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(mockPrismaService.trip.findUnique).toHaveBeenCalledWith({
@@ -133,7 +133,7 @@ describe('TripService', () => {
         },
       );
 
-      await service.updateTrip(id, dto as never, userId);
+      await service.updateTrip(id, dto, userId);
 
       expect(mockPrismaService.pack.findUnique).toHaveBeenCalledWith({
         where: { id: 'pack-1', userId },

@@ -155,7 +155,7 @@ describe('ListService', () => {
         },
       );
 
-      await service.createList(dto as never, userId);
+      await service.createList(dto, userId);
 
       expect(capturedData).toMatchObject({
         name: 'Test List',
@@ -178,7 +178,7 @@ describe('ListService', () => {
       };
       mockPrismaService.list.findUnique.mockResolvedValue({ id, userId });
 
-      await service.updateList(id, dto as never, userId);
+      await service.updateList(id, dto, userId);
 
       expect(mockPrismaService.$transaction).toHaveBeenCalled();
       expect(mockPrismaService.list.findUnique).toHaveBeenCalledWith({
